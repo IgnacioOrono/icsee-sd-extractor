@@ -1,0 +1,42 @@
+name: Camera report / Reporte de cámara
+description: Tell us if it worked with your camera / Contanos si funcionó con tu cámara
+title: "[Camera] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not upload videos, photos or copies of your card.** They contain private footage.
+        **No subas videos, fotos ni copias de tu tarjeta.** Tienen imágenes privadas.
+  - type: input
+    id: model
+    attributes:
+      label: Camera model and app / Modelo de cámara y app
+      placeholder: "X3-WQ-B, iCSee"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Card size / Tamaño de la tarjeta
+      placeholder: "64 GB"
+  - type: input
+    id: signature
+    attributes:
+      label: First 6 characters of the card / Primeros 6 caracteres de la tarjeta
+      description: "sudo head -c 6 /dev/sdX"
+      placeholder: "WFS0.4"
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result / Resultado
+      options:
+        - Works / Funciona
+        - Partially / A medias
+        - Does not work / No funciona
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Messages and details / Mensajes y detalles
+      description: Remove dates, names and addresses first. / Antes, borrá fechas, nombres y direcciones.
