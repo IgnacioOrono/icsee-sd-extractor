@@ -307,3 +307,8 @@ primeros 64 MiB; `medio.bin`, 64 MiB a partir del MiB 30000:
 - Contenido de la segunda partición.
 - Código 0xF9, mencionado en otros equipos Xiongmai y ausente en las muestras.
 - Diferencias con WFS0.3 y WFS0.5.
+
+## Referencia
+
+El significado de algunos campos de la cabecera se contrastó con
+[sleuthkit4.9.0-wfs](https://github.com/gbatmobile/sleuthkit4.9.0-wfs).
