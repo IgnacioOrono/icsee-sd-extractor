@@ -1,0 +1,37 @@
+# --- Datos privados: imágenes de la SD, muestras y videos. NUNCA van a git. ---
+/muestras/
+/salida/
+*.bin
+*.img
+*.raw
+*.dd
+*.h264
+*.h265
+*.264
+*.265
+*.hevc
+*.mp4
+*.mkv
+*.avi
+*.wav
+*.pcm
+*.g711
+*.alaw
+*.jpg
+*.jpeg
+*.png
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# --- Editor / local ---
+.vscode/
+.idea/
+.claude/settings.local.json
