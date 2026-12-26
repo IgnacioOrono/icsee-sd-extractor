@@ -7,7 +7,7 @@ from datetime import datetime
 from .wfs import decodificar_fecha
 
 I, P, AUDIO = 0xFC, 0xFD, 0xFA
-LARGO_MAX = 4 << 20  # cota de cordura: ningún cuadro real se acerca a 4 MiB
+LARGO_MAX = 4 << 20  # límite máximo razonable: los cuadros reales son mucho menores
 RELLENO_MAX = 4096  # en las muestras reales el relleno final no llega a 1024 bytes
 _CODIGO = re.compile(rb"\x00\x00\x01[\xfa\xfc\xfd]")
 _CAB = {I: 16, P: 8, AUDIO: 8}

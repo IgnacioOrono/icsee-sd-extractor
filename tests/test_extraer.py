@@ -15,7 +15,7 @@ SEG = timedelta(seconds=1)
 
 
 class Falsa:
-    """Tarjeta de mentira: cada grabación tiene sus bytes en memoria."""
+    """Tarjeta simulada: cada grabación tiene sus bytes en memoria."""
 
     tam_bloque = 1 << 20
 
@@ -48,7 +48,7 @@ class TestPlan(unittest.TestCase):
         audio = io.BytesIO()
         p = planificar(tarjeta, tarjeta.grabs, desde and s.BASE + desde * SEG,
                        hasta and s.BASE + hasta * SEG, audio)
-        # Pase lo que pase, el audio debe durar lo mismo que el video.
+        # En todos los casos, el audio debe durar lo mismo que el video.
         self.assertEqual(len(audio.getvalue()), round(p.cuadros * 8000 / 12))
         return p, audio.getvalue()
 

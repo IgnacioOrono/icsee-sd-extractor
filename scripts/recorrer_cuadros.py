@@ -14,7 +14,7 @@ import struct
 from collections import Counter
 
 INICIO = re.compile(rb"\x00\x00\x01[\xfa\xfc\xfd]")
-LARGO_MAX = 4 << 20  # cota de cordura para descartar coincidencias por azar
+LARGO_MAX = 4 << 20  # límite máximo razonable, para descartar coincidencias por azar
 
 
 def fecha(v):

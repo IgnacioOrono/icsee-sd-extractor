@@ -1,4 +1,4 @@
-# --- Datos privados: imágenes de la SD, muestras y videos. NUNCA van a git. ---
+# --- Datos privados: volcados, muestras y videos. No se versionan. ---
 /muestras/
 /salida/
 *.bin
