@@ -1,4 +1,6 @@
-# Video extraction from iCSee / XMEye camera SD cards (WFS0.4)
+# icsee-sd-extractor
+
+Video extraction from iCSee / XMEye camera SD cards (WFS0.4).
 
 [Español](README.es.md)
 
